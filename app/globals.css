@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 @theme inline {
-  --font-sans: var(--font-cairo), sans-serif;
-  --font-serif: var(--font-amiri), serif;
+  --font-sans: var(--font-cairo), "Cairo", sans-serif;
+  --font-serif: var(--font-amiri), "Amiri", serif;
   --color-nibras-black: #050505;
   --color-nibras-card: #110E0B;
   --color-nibras-orange: #FF6B00;

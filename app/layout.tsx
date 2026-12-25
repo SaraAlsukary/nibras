@@ -16,7 +16,7 @@ const amiri = Amiri({
 
 export const metadata: Metadata = {
   title: "نبراس | شعلة روح منبعثة من قلم",
-  description: "فريق نبراس الكتابي - مساحة للأدب، التدوين، الرواية، المعرفة، وعلم النفس.",
+  description: "فريق نبراس الكتابي - مساحة للأدب، التدوين، الرواية، المعرًفة، وعلم النفس.",
 };
 
 export default function RootLayout({
