@@ -19,7 +19,7 @@ const nibrasBooks = [
         title: "من زاوية مختلفة",
         tag: "#من_زاوية_مختلفة",
         cover: "/books/2.jpeg",
-        wattpadUrl: "https://www.wattpad.com/user/SaraAlsukary",
+        wattpadUrl: "https://www.wattpad.com/story/421893342-%D9%85%D9%90%D9%86%D9%92-%D8%B2%D9%8E%D8%A7%D9%88%D9%90%D9%8A%D9%8E%D8%A9-%D9%85%D9%8F%D8%AE%D8%AA%D9%8E%D9%84%D9%90%D9%81%D8%A9",
         summary:
             "مقالات وتأملات تعيد قراءة المألوف من زوايا أعمق وأكثر جرأةً ووعياً.",
     },
@@ -27,7 +27,7 @@ const nibrasBooks = [
         title: "ترانيم قلم",
         tag: "#ترانيم_قلم",
         cover: "/books/1.jpeg",
-        wattpadUrl: "https://www.wattpad.com/user/SaraAlsukary",
+        wattpadUrl: "https://www.wattpad.com/story/421893209-%D8%AA%D9%8E%D8%B1%D8%A7%D9%86%D9%8A%D9%85%D9%8F-%D9%82%D9%8E%D9%84%D9%8E%D9%85%D9%92",
         summary:
             "نصوص وجدانية وخواطر منتقاة تلامس الروح وتبقى كأثرٍ هادئ بعد القراءة.",
     },
@@ -35,7 +35,7 @@ const nibrasBooks = [
         title: "بين دفتي كتاب",
         tag: "#بين_دفتي_كتاب",
         cover: "/books/3.jpeg",
-        wattpadUrl: "https://www.wattpad.com/user/SaraAlsukary",
+        wattpadUrl: "https://www.wattpad.com/story/421892762-%D8%A8%D9%8A%D9%86%D9%8E-%D8%AF%D9%81%D9%91%D8%AA%D9%8A%D9%91-%D9%83%D9%90%D8%AA%D8%A7%D8%A8%D9%92",
         summary:
             "قراءات وتقييمات مركّزة تساعد القارئ على اختيار كتابه التالي بثقة.",
     },
